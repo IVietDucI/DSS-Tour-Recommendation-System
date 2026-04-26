@@ -1,0 +1,13 @@
+# Bỏ qua file biến môi trường nhạy cảm
+.env
+
+# Bỏ qua các file cấu hình của editor
+.vscode/
+
+# Bỏ qua các file cache của Python
+__pycache__/
+*.pyc
+
+# Bỏ qua môi trường ảo (nếu sau này bạn có tạo)
+venv/
+env/
